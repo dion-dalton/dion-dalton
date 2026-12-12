@@ -73,7 +73,6 @@ Pesquisa e Inovação, Experimentação e desenvolvimento
     <img src="/assets/icon/.svg" height="50" alt=""><!--cpp-->
     <img src="/assets/icon/c.svg" height="50" alt="C">
     <img src="/assets/icon/devc++.png" height="50" alt="Dev C++">
-    <img src="/assets/icon/html.svg" height="50" alt="Html">
     <img src="/assets/icon/json.png" height="50" alt="Json">
     <img src="/assets/icon/mysql.svg" height="50" alt="Sql">
     <img src="/assets/icon/obsidian.svg" height="50" alt="Obsidian">
@@ -82,6 +81,8 @@ Pesquisa e Inovação, Experimentação e desenvolvimento
     <img src="/assets/icon/raspberrypi.svg" height="50" alt="Raspberry pi">
     <img src="/assets/icon/vscode.svg" height="50" alt="Vscode">
     <img src="/assets/icon/javascript.png" height="50" alt="javascript">
+    <img src="/assets/icon/html.webp" height="50" alt="Html5">
+    <img src="/assets/icon/CSS3.webp" heigh="50" alt="css3">
   </div>
 <br>
 
