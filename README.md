@@ -80,9 +80,9 @@ Pesquisa e Inovação, Experimentação e desenvolvimento
     <img src="/assets/icon/python.svg" height="50" alt="Python">
     <img src="/assets/icon/raspberrypi.svg" height="50" alt="Raspberry pi">
     <img src="/assets/icon/vscode.svg" height="50" alt="Vscode">
-    <img src="/assets/icon/javascript.png" height="50" alt="javascript">
-    <img src="/assets/icon/html.webp" height="50" alt="Html5">
-    <img src="/assets/icon/CSS3.webp" heigh="50" alt="css3">
+    <img src="/assets/icon/Javascript.png" height="50" alt="javascript">
+    <img src="/assets/icon/HTML5.webp" height="50" alt="Html5">
+    <img src="/assets/icon/CSS3.webp" height="50" alt="css3">
   </div>
 <br>
 
